@@ -37,7 +37,7 @@ To follow along during the demos, have the following ready before the webinar be
 
 ## Session Agenda
 
-### Welcome and Setup `0:00 – 0:05`
+### Welcome and Setup
 
 - Instructor introductions and session overview
 - Confirm participants can access Copilot Chat
@@ -45,7 +45,7 @@ To follow along during the demos, have the following ready before the webinar be
 
 ---
 
-### Module 1 — Get Started with Copilot Chat `0:05 – 0:20` *(15 min)*
+### Module 1 — Get Started with Copilot Chat
 
 **What the instructor will cover:**
 
@@ -69,7 +69,7 @@ The instructor will then:
 
 ---
 
-### Module 2 — Write Effective Prompts `0:20 – 0:42` *(22 min)*
+### Module 2 — Write Effective Prompts
 
 **What the instructor will cover:**
 
@@ -80,7 +80,7 @@ The instructor will then:
 
 **Live demo — follow along:**
 
-> **Part A — Strong vs. Weak (3 min)**
+> **Part A — Strong vs. Weak**
 >
 > First, try the weak version:
 > *"Tell me about federal drug enforcement."*
@@ -88,7 +88,7 @@ The instructor will then:
 > Then try the strong version:
 > *"I am a senior policy advisor to the Deputy Attorney General drafting a briefing paper. Summarize the key pillars of the federal approach to combating drug trafficking, including the roles of DEA, FBI, and U.S. Attorneys' Offices. Focus on interagency coordination. Present as 4–5 bullet points, one sentence each, in formal policy-brief tone."*
 
-> **Part B — Hallucination Prevention (10 min)**
+> **Part B — Hallucination Prevention**
 >
 > The instructor will demonstrate three techniques back-to-back:
 >
@@ -102,7 +102,7 @@ The instructor will then:
 > The instructor will upload **DOJ-After-Action-Report.md** and prompt:
 > *"Using only the attached document, summarize the three most important operational gaps identified. Do not add information from outside this document."*
 
-> **Part C — Fixing a Flawed Prompt (3 min)**
+> **Part C — Fixing a Flawed Prompt**
 >
 > The instructor will enter this broken prompt and ask participants to spot the problems before fixing it live:
 > *"Give me a detailed one-sentence summary of all DOJ civil rights cases since 2020 in bullet format as a single paragraph."*
@@ -111,7 +111,7 @@ The instructor will then:
 
 ---
 
-### Module 3 — Work Smarter Across Microsoft 365 `0:42 – 0:57` *(15 min)*
+### Module 3 — Work Smarter Across Microsoft 365
 
 **What the instructor will cover:**
 
@@ -123,19 +123,19 @@ The instructor will then:
 
 The instructor will walk through three rapid demos using the fictional DOJ Priorities Review scenario (September 2026), showing how a senior DAG advisor would use Copilot to build real work products.
 
-> **Demo 1 — Word (4 min)**
+> **Demo 1 — Word**
 >
 > In Word, the instructor will upload **DOJ-After-Action-Report.md** and draft a read-ahead document opening section:
 > *"Draft the Purpose and Background sections for a DOJ Priorities Review read-ahead. The review is on 14–15 September 2026 at the Robert F. Kennedy Building. Draw on the attached document for context. Use formal government writing style."*
 
-> **Demo 2 — Excel (4 min)**
+> **Demo 2 — Excel**
 >
 > The instructor will attach **DOJ-Budget-Data.csv** in Copilot Chat and prompt:
 > *"Summarize the total budget allocation and spend by program office. Which offices are at risk of exceeding their FY2026 budget before year-end?"*
 >
 > Then show how to take that analysis and manually build a column chart in Excel — the GCC workaround for chart generation.
 
-> **Demo 3 — Outlook (3 min)**
+> **Demo 3 — Outlook**
 >
 > In Outlook, the instructor will draft an invitation from the DAG's office:
 > *"Draft a formal email from the Office of the Deputy Attorney General to all Component Directors inviting them to the DOJ Priorities Review on 14–15 September 2026. Include an RSVP deadline of 5 September. Formal government style."*
@@ -147,7 +147,7 @@ The instructor will walk through three rapid demos using the fictional DOJ Prior
 
 ---
 
-### Q&A and Next Steps `0:57 – 1:00` *(3 min)*
+### Q&A and Next Steps
 
 - Open Q&A
 - How to access the full hands-on workshop *(4-hour instructor-led lab)*

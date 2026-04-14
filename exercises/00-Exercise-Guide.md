@@ -33,25 +33,23 @@ These exercises are designed for **Microsoft 365 Government Community Cloud (GCC
 
 ## Schedule
 
-| Time Block | Duration | Activity | Slide Reference |
-|-----------|----------|----------|-----------------|
-| 0800–0830 | 30 min | **Module 1 Lecture** — Get started with Copilot Chat | Slides 2–12 |
-| 0830–0900 | 30 min | **Exercise 1** — Getting Started | Slide 12 |
-| 0900–0915 | 15 min | Break | |
-| 0915–1000 | 45 min | **Module 2 Lecture** — Write effective prompts + Hallucinations & Reliability | Slides 13–23 |
-| 1000–1115 | 75 min | **Exercise 2** — Writing Effective Prompts for Legal and Law Enforcement Work | Slide 23 |
-| 1115–1130 | 15 min | Break | |
-| 1130–1200 | 30 min | **Module 3 Lecture** — Work smarter with Copilot Chat | Slides 24–38 |
-| 1200–1400 | 120 min | **Exercise 3** — Plan a DOJ Priorities Review | Slide 35 |
-| 1400–1415 | 15 min | **Wrap-up and Q&A** | |
-
-**Total instruction + exercise time:** ~4 hours (with 45 min of breaks)
+| Activity | Slide Reference |
+|----------|-----------------|
+| **Module 1 Lecture** — Get started with Copilot Chat | Slides 2–12 |
+| **Exercise 1** — Getting Started | Slide 12 |
+| *Break* | |
+| **Module 2 Lecture** — Write effective prompts + Hallucinations & Reliability | Slides 13–23 |
+| **Exercise 2** — Writing Effective Prompts for Legal and Law Enforcement Work | Slide 23 |
+| *Break* | |
+| **Module 3 Lecture** — Work smarter with Copilot Chat | Slides 24–38 |
+| **Exercise 3** — Plan a DOJ Priorities Review | Slide 35 |
+| **Wrap-up and Q&A** | |
 
 ---
 
 ## Exercise Summary
 
-### Exercise 1: Getting Started with Copilot Chat (30 min)
+### Exercise 1: Getting Started with Copilot Chat
 **File:** `Exercise-1-Getting-Started.md`  
 **Module:** 1 — Get started with Microsoft 365 Copilot Chat  
 **Topics covered:**
@@ -60,12 +58,12 @@ These exercises are designed for **Microsoft 365 Government Community Cloud (GCC
 - Entering DOJ-relevant prompts, checking sources, refining responses
 - Enterprise Data Protection awareness
 
-### Exercise 2: Writing Effective Prompts for Legal and Law Enforcement Work (75 min)
+### Exercise 2: Writing Effective Prompts for Legal and Law Enforcement Work
 **File:** `Exercise-2-Effective-Prompts.md`  
 **Module:** 2 — Write effective prompts to achieve optimal results  
 **Topics covered:**
 - The five prompt elements: Role, Goal, Context, Source, Expectations
-- **Catching and preventing AI hallucinations** (Task 2.2 — 20–25 min dedicated)
+- **Catching and preventing AI hallucinations** (Task 2.2)
   - Triggering a hallucination with an obscure legal query
   - Detecting fabricated case citations, invented statutes, and made-up precedents
   - Anti-hallucination techniques: source constraining, inline attribution, document upload, confidence requests
@@ -75,7 +73,7 @@ These exercises are designed for **Microsoft 365 Government Community Cloud (GCC
 - Identifying and fixing common prompting mistakes
 - Using and customizing the Prompt Gallery
 
-### Exercise 3: Work Smarter — Plan a DOJ Priorities Review (120 min)
+### Exercise 3: Work Smarter — Plan a DOJ Priorities Review
 **File:** `Exercise-3-Work-Smarter.md`  
 **Module:** 3 — Work smarter with Copilot Chat  
 **Topics covered:**
