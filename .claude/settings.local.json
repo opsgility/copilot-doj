@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(rm \"INDOPACOM - MS-4023-ENU-PowerPoint_01.pptx\")",
+      "Bash(rm assets/2024-INDOPACOM-Strategy.pdf)",
+      "Bash(rm assets/2024-National-Defense-Strategy.pdf)",
+      "Bash(rm assets/CopilotResources.zip)",
+      "Bash(rm assets/HADR-After-Action-Report.md)",
+      "Bash(python:*)"
+    ]
+  }
+}
