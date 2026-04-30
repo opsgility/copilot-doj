@@ -111,6 +111,23 @@ The instructor will then:
 
 ---
 
+### Hands-On Prompt Playground
+
+**[Exercise: Hands-On Prompt Playground](exercises/Exercise-Prompt-Playground.md)**
+
+Participants practice writing and refining their own prompts across three categories of DOJ work: legal tasks, investigative tasks, and administrative tasks. Each section provides a scenario and a starter prompt with guided iteration — no single right answer, just hands-on repetition.
+
+**What participants will do:**
+
+- Compare weak and strong prompts side by side for legal research, investigative summaries, and executive correspondence
+- Apply hallucination-prevention techniques (source constraining, attribution, document grounding) in realistic DOJ contexts
+- Iteratively refine Copilot responses using targeted follow-up prompts
+- Build a prompt from scratch for their own work context using the five-element framework
+
+> This exercise can be completed independently after the webinar or as a guided lab in the full 4-hour workshop.
+
+---
+
 ### Module 3 — Work Smarter Across Microsoft 365
 
 **What the instructor will cover:**

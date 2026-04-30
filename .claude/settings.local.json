@@ -7,7 +7,11 @@
       "Bash(rm assets/2024-National-Defense-Strategy.pdf)",
       "Bash(rm assets/CopilotResources.zip)",
       "Bash(rm assets/HADR-After-Action-Report.md)",
-      "Bash(python:*)"
+      "Bash(python:*)",
+      "Bash(git status:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)"
     ]
   }
 }
